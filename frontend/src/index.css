@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg: #fdfcf8;
+    --bg2: #f9f6ef;
+    --border: #e8dfd0;
+    --text: #1c1917;
+    --text-muted: #78716c;
+    --accent: #f97316;
+  }
+
+  * { box-sizing: border-box; }
+
+  html {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background-color: var(--bg);
+  }
+
+  h1, h2, h3 {
+    font-family: 'DM Serif Display', serif;
+  }
+
+  /* Scrollbar */
+  ::-webkit-scrollbar { width: 4px; height: 4px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: #d6cfc4; border-radius: 4px; }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-orange-500 hover:bg-orange-600 active:scale-95 text-white font-medium px-5 py-2.5 rounded-xl transition-all duration-150 text-sm;
+  }
+  .btn-secondary {
+    @apply bg-cream-100 hover:bg-cream-200 active:scale-95 text-stone-700 font-medium px-5 py-2.5 rounded-xl border border-cream-300 transition-all duration-150 text-sm;
+  }
+  .btn-ghost {
+    @apply hover:bg-cream-100 active:scale-95 text-stone-600 font-medium px-4 py-2 rounded-xl transition-all duration-150 text-sm;
+  }
+  .card {
+    @apply bg-white rounded-2xl border border-cream-200 shadow-card;
+  }
+  .input {
+    @apply w-full bg-cream-50 border border-cream-300 rounded-xl px-4 py-2.5 text-sm text-stone-800 placeholder-stone-400 focus:outline-none focus:ring-2 focus:ring-orange-300 focus:border-transparent transition;
+  }
+  .vibe-chip {
+    @apply inline-flex items-center gap-1 text-xs font-medium px-2.5 py-1 rounded-full border cursor-pointer select-none transition-all duration-100 active:scale-95;
+  }
+  .tab-active {
+    @apply text-orange-500 border-b-2 border-orange-500 font-semibold;
+  }
+  .tab-inactive {
+    @apply text-stone-500 hover:text-stone-700 border-b-2 border-transparent;
+  }
+}
+
+/* Fade-in animation for cards */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.fade-up { animation: fadeUp 0.25s ease both; }
+
+/* Skeleton shimmer */
+@keyframes shimmer {
+  0%   { background-position: -400px 0; }
+  100% { background-position: 400px 0; }
+}
+.skeleton {
+  background: linear-gradient(90deg, #f2ece0 25%, #fdfcf8 50%, #f2ece0 75%);
+  background-size: 800px 100%;
+  animation: shimmer 1.4s infinite;
+  border-radius: 8px;
+}
