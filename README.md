@@ -1,4 +1,4 @@
-# vibeSPOT 🗺️
+# vibeSPOT 
 
 > **Real places, real vibes.** An anti-polished, real-time social discovery platform for Gen Z to explore cafes, hangouts, and niche spots through authentic community experiences.
 
@@ -6,7 +6,7 @@
 
 ---
 
-## 📸 What is vibeSPOT?
+## What is vibeSPOT?
 
 Most discovery platforms are broken for Gen Z:
 - **Zomato / Google Maps** → static, outdated, incentivized reviews
@@ -17,27 +17,27 @@ vibeSPOT fixes this. Posts are **uneditable**, optionally **ephemeral**, and **G
 
 ---
 
-## ✨ Features
+## Features
 
 | Feature | Description |
 |---|---|
-| 📍 **Location-based feed** | Posts within X km, filterable by New / 🔥 Trending / 💎 Hidden |
-| 🎭 **Vibe tags** | Community tags instead of ratings — upvote or downvote each vibe |
-| 📸 **Raw posts** | Text + images, uneditable after posting, optional 6/24/72hr expiry |
-| ⭐ **Place ratings** | 1–5 star rating aggregated across all visitors |
-| 🗳️ **Polls** | Quick polls attached to posts with live vote percentages |
-| ⚡ **Impromptu meetups** | Create instant meetups with auto-expiry and real-time join via WebSocket |
-| 🔖 **Save posts** | Bookmark any post to a private saved collection |
-| 👤 **Profiles + follow** | Follow users, see their posts, followers, and following lists |
-| 🔍 **Search** | Unified search for people and places with instant results |
-| 🗺️ **Google Maps autocomplete** | Precise location picking when adding a new place |
-| 💬 **Comments** | Threaded comments on every post with real-time updates |
-| 🔐 **Auth** | Register/login with email **or** username, JWT + refresh token flow |
-| 🖼️ **Profile pictures** | Upload avatar via Cloudinary |
+| **Location-based feed** | Posts within X km, filterable by New / 🔥 Trending / 💎 Hidden |
+| **Vibe tags** | Community tags instead of ratings — upvote or downvote each vibe |
+| **Raw posts** | Text + images, uneditable after posting, optional 6/24/72hr expiry |
+| **Place ratings** | 1–5 star rating aggregated across all visitors |
+| **Polls** | Quick polls attached to posts with live vote percentages |
+| **Impromptu meetups** | Create instant meetups with auto-expiry and real-time join via WebSocket |
+| **Save posts** | Bookmark any post to a private saved collection |
+| **Profiles + follow** | Follow users, see their posts, followers, and following lists |
+| **Search** | Unified search for people and places with instant results |
+| **Google Maps autocomplete** | Precise location picking when adding a new place |
+| **Comments** | Threaded comments on every post with real-time updates |
+| **Auth** | Register/login with email **or** username, JWT + refresh token flow |
+| **Profile pictures** | Upload avatar via Cloudinary |
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 ```
 Frontend    React 18 + Vite + Tailwind CSS
@@ -51,7 +51,7 @@ Cache       Redis (optional)
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 vibespot/
@@ -119,12 +119,12 @@ vibespot/
 
 ---
 
-## 🚀 Setup & Installation
+## Setup & Installation
 
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/vibespot.git
+git clone https://github.com/sanyaa404/vibespot.git
 cd vibespot
 ```
 
@@ -271,7 +271,7 @@ npm run dev:frontend
 
 ---
 
-## ⚡ Socket Events
+## Socket Events
 
 | Event | Direction | Description |
 |---|---|---|
@@ -285,7 +285,7 @@ npm run dev:frontend
 
 ---
 
-## 🧠 Engineering Highlights
+## Engineering Highlights
 
 - **Geo queries** — MongoDB `2dsphere` index + `$geoWithin / $centerSphere` (compatible with Atlas M0 free tier)
 - **Feed ranking** — score = `(likes × 2 + comments × 3) × e^(−hours/24)` time-decay
@@ -297,7 +297,7 @@ npm run dev:frontend
 
 ---
 
-## 🎨 Default Vibe Tags
+## Default Vibe Tags
 
 Seeded automatically via `POST /api/vibes/seed`:
 
@@ -305,7 +305,7 @@ Seeded automatically via `POST /api/vibes/seed`:
 
 ---
 
-## 🗺️ Roadmap
+## Roadmap
 
 - [ ] Map view (Leaflet pins for nearby posts + places)
 - [ ] Push notifications (Web Push API)
